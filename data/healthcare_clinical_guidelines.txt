@@ -1,0 +1,135 @@
+CLINICAL PRACTICE GUIDELINES FOR TYPE 2 DIABETES MANAGEMENT
+
+Executive Summary
+
+Type 2 diabetes mellitus (T2DM) is a chronic metabolic disorder characterized by insulin resistance 
+and relative insulin deficiency. This document provides evidence-based guidelines for healthcare 
+professionals managing patients with T2DM.
+
+Diagnostic Criteria
+
+According to the American Diabetes Association (ADA), diabetes is diagnosed when:
+1. Fasting plasma glucose ≥126 mg/dL (7.0 mmol/L)
+2. 2-hour plasma glucose ≥200 mg/dL (11.1 mmol/L) during oral glucose tolerance test
+3. HbA1c ≥6.5% (48 mmol/mol)
+4. Random plasma glucose ≥200 mg/dL with classic symptoms
+
+Treatment Goals
+
+The primary objectives of T2DM management include:
+- Achieving and maintaining glycemic targets (HbA1c <7% for most adults)
+- Preventing acute complications (hypoglycemia, hyperglycemic crises)
+- Reducing risk of chronic complications (cardiovascular disease, nephropathy, retinopathy, neuropathy)
+- Improving quality of life and reducing symptom burden
+
+Pharmacological Management
+
+First-Line Therapy:
+Metformin remains the preferred initial pharmacological agent for T2DM unless contraindicated. 
+Starting dose: 500mg once or twice daily with meals, titrated to 1000mg twice daily based on 
+tolerability and glycemic response.
+
+Second-Line Therapy:
+If metformin monotherapy is insufficient, consider adding:
+- SGLT2 inhibitors (empagliflozin, dapagliflozin) - cardiovascular and renal benefits
+- GLP-1 receptor agonists (semaglutide, dulaglutide) - weight loss and CV protection
+- DPP-4 inhibitors (sitagliptin, linagliptin) - weight neutral, well-tolerated
+- Sulfonylureas (glimepiride, glyburide) - cost-effective but risk of hypoglycemia
+
+Insulin Therapy:
+Indicated when oral agents fail to achieve glycemic targets or in presence of severe hyperglycemia.
+Basal insulin (glargine, detemir, degludec) typically started at 10 units or 0.1-0.2 units/kg daily.
+
+Lifestyle Modifications
+
+Medical Nutrition Therapy:
+- Caloric restriction for overweight/obese patients (500-750 kcal deficit)
+- Carbohydrate intake: 45-60% of total calories
+- Emphasis on whole grains, vegetables, lean proteins
+- Limit saturated fats to <7% of total calories
+- Sodium restriction to <2300mg daily for hypertensive patients
+
+Physical Activity:
+Recommend at least 150 minutes per week of moderate-intensity aerobic exercise spread over 
+3-5 days with no more than 2 consecutive days without activity. Include resistance training 
+2-3 times per week.
+
+Monitoring and Follow-up
+
+Laboratory Testing:
+- HbA1c: Every 3 months if not at goal; every 6 months if stable
+- Lipid profile: Annually or more frequently if abnormal
+- Urine albumin-to-creatinine ratio: Annually
+- Serum creatinine and eGFR: Annually
+- Liver function tests: Before starting and periodically on certain medications
+
+Clinical Assessments:
+- Blood pressure at every visit
+- Foot examination annually (more frequently if high-risk)
+- Dilated eye examination annually
+- Dental examination every 6 months
+
+Complication Prevention
+
+Cardiovascular Risk Reduction:
+- Statin therapy for all patients aged 40-75 with T2DM
+- Aspirin 75-162mg daily for secondary prevention
+- Blood pressure target <130/80 mmHg for most patients
+- ACE inhibitors or ARBs for patients with albuminuria
+
+Nephropathy Prevention:
+Early detection through annual screening with urine albumin-to-creatinine ratio and serum creatinine.
+SGLT2 inhibitors and GLP-1 agonists have demonstrated renal protective effects.
+
+Retinopathy Prevention:
+Optimal glycemic and blood pressure control reduce risk of diabetic retinopathy progression.
+Annual dilated eye examinations essential for early detection.
+
+Neuropathy Management:
+Screen for distal symmetric polyneuropathy at diagnosis and annually thereafter using 10-g 
+monofilament testing, vibration perception, and ankle reflexes. First-line pharmacological 
+treatments include pregabalin, duloxetine, and gabapentin.
+
+Special Populations
+
+Elderly Patients:
+Less stringent HbA1c targets (7.5-8.5%) appropriate due to hypoglycemia risk and limited 
+life expectancy. Avoid medications with high hypoglycemia risk.
+
+Pregnancy:
+Pre-conception counseling essential. Target HbA1c <6.5% before conception if achievable 
+without significant hypoglycemia. Insulin is preferred therapy during pregnancy.
+
+Chronic Kidney Disease:
+Adjust medication dosages based on eGFR. Avoid metformin if eGFR <30 mL/min/1.73m². 
+SGLT2 inhibitors contraindicated at eGFR <20-25 mL/min/1.73m².
+
+Patient Education
+
+Self-Management Education:
+All patients should receive comprehensive diabetes self-management education covering:
+- Disease pathophysiology and treatment rationale
+- Nutrition and meal planning
+- Physical activity guidelines
+- Medication administration and adherence
+- Blood glucose monitoring techniques
+- Recognition and treatment of hypoglycemia
+- Foot care and daily inspection
+- Sick day management
+
+Technology Integration:
+Consider continuous glucose monitoring (CGM) for patients on intensive insulin therapy.
+Insulin pumps may benefit select patients requiring complex insulin regimens.
+
+Conclusion
+
+Effective T2DM management requires a comprehensive, patient-centered approach combining 
+pharmacological therapy, lifestyle modification, regular monitoring, and patient education. 
+Individualization of treatment goals and strategies based on patient characteristics, 
+preferences, and comorbidities is essential for optimal outcomes.
+
+This clinical practice guideline represents current evidence-based recommendations and should 
+be adapted to individual patient circumstances in consultation with healthcare providers.
+
+Last Updated: 2024
+Version: 2.1
